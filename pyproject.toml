@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subrouter-local"
+version = "1.0.0"
+description = "本地订阅路由器：重叠条件去重、版本化回放、暂停恢复与交付链路查询"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["subrouter"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-ra"
